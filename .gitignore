@@ -1,0 +1,33 @@
+# AutoCAD & general 2D/3D CAD formats
+*.dwg
+*.dxf
+*.dwt
+
+# 3D Solids & Exchange formats
+*.step
+*.stp
+*.iges
+*.igs
+*.sat
+*.brep
+
+# SolidWorks
+*.sldprt
+*.sldasm
+*.slddrw
+
+# Autodesk Inventor
+*.ipt
+*.iam
+*.idw
+*.ipn
+
+# Fusion 360 & Rhino
+*.f3d
+*.3dm
+
+# Blender, STL, & 3D Printing
+*.stl
+*.obj
+*.fbx
+*.blend

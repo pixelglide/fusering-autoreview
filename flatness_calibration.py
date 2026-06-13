@@ -57,4 +57,4 @@ lowest_ratio_filename = results[lowest_ratio_index][0]
 
 # Output to terminal
 print("The average surface area ratio is: ", average_ratio)
-print("The file with the lowest ratio was: ", lowest_ratio_filename, " with a ratio of ", lowest_ratio)
+print("The file with the lowest ratio was", lowest_ratio_filename, "with a ratio of", lowest_ratio)
